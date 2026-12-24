@@ -1,0 +1,10 @@
+{
+  "name": "tg-bot",
+  "type": "module",
+  "scripts": { "start": "node bot.js" },
+  "dependencies": {
+    "grammy": "^1.30.0",
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "engines": { "node": ">=20" }
+}
